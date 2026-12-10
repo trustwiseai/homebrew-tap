@@ -1,8 +1,8 @@
 cask "trustwise-cli" do
-  version "4.11.0"
+  version "4.15.1"
 
   on_arm do
-    sha256 "eddda3d8eabf393128158e7873929bc106770ca33d265215083ddfc37bbc4aac"
+    sha256 "b5dd087cec7510e56f339af67f654c4f12ce4021ebc0abcdcf1e59b134e57034"
     url "https://github.com/trustwiseai/homebrew-tap/releases/download/v#{version}/trustwise-macos-arm64.tar.gz"
   end
 
